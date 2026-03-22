@@ -1,0 +1,201 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+/* Sticky Header */
+.sticky {
+  position: sticky;
+  top: 0;
+  background: black;
+  color: white;
+  padding: 10px;
+}
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: red;
+}
+main {
+  padding: 20px;
+}
+
+.grid-home {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.grid-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #f4f4f4;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+  position: relative;
+  top: 10px;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: #e0e0e0;
+}
+.card img:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+.card p {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.spec-table {
+  width: 90%;
+  max-width: 800px;
+  margin: 30px auto;
+  border-collapse: collapse;
+}
+
+.spec-table th, .spec-table td {
+  border: 1px solid gray;
+  padding: 10px;
+  text-align: center;
+}
+
+.spec-table th {
+  background-color: #222;
+  color: white;
+}
+.tips-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.tip-card {
+  background: #f4f4f4;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.tip-card:hover {
+  transform: translateY(-10px);
+  background: #e0e0e0;
+}
+.tips-main {
+  padding: 20px;
+  text-align: center;
+}
+
+.intro {
+  max-width: 700px;
+  margin: auto;
+  margin-bottom: 20px;
+}
+.dark-btn, button {
+  padding: 10px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+.dark-btn:hover, button:hover {
+  background: red;
+}
+
+.contact-main {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, select, textarea {
+  padding: 8px;
+}
+
+.dark {
+  background-color: #111;
+  color: white;
+}
+
+.dark .tip-card,
+.dark .card {
+  background: #222;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  background: black;
+  color: white;;
+  margin-top: 20px;
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+  .grid-home {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .tips-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tip-card {
+    width: 90%;
+  }
+
+  nav a {
+    display: block;
+    margin: 5px 0;
+  }
+}
+
+/* 📱 TABLET */
+@media (max-width: 1024px) {
+  .grid-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
